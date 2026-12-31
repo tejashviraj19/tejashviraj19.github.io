@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     type: "website",
     title: `${site.name} — From Circuit Design to Real-World Hardware`,
     description: "PCB design, embedded systems and sensor interfacing — from schematic to fabrication-ready files.",
-    images: [{ url: "/og.jpg", width: 1200, height: 630, alt: "Multi-sensor interface PCB designed by Tejashvi Raj" }],
+    images: [{ url: "/og-new.jpg", width: 1200, height: 630, alt: "Multi-sensor interface PCB designed by Tejashvi Raj" }],
   },
   twitter: { card: "summary_large_image" },
   robots: { index: true, follow: true },
